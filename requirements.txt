@@ -1,0 +1,9 @@
+ultralytics
+gradio
+opencv-python
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+pillow
